@@ -1,0 +1,24 @@
+setting,platform,tool_latency_ms,config,ms_per_step_median,ms_per_step_min,log_bytes_per_step
+local,darwin,0.0,no fault tolerance (B0),0.1313,0.066,0.1
+local,darwin,0.0,"WAL, no fsync",0.2814,0.2548,262.0
+local,darwin,0.0,"WAL, sync NORMAL",0.3162,0.2334,262.0
+local,darwin,0.0,"WAL, sync FULL",0.3865,0.344,262.0
+local,darwin,0.0,"WAL, sync FULL + fullfsync",6.5749,6.2101,262.0
+local,darwin,0.0,WAL FULL + checkpoint K=5,0.3566,0.3208,262.0
+local,darwin,0.0,WAL FULL + checkpoint K=1,0.4449,0.3935,262.0
+local,darwin,1.0,no fault tolerance (B0),1.6533,1.4326,0.1
+local,darwin,1.0,"WAL, no fsync",2.1851,1.636,262.0
+local,darwin,1.0,"WAL, sync NORMAL",1.9412,1.6705,262.0
+local,darwin,1.0,"WAL, sync FULL",2.1523,2.0052,262.0
+local,darwin,1.0,"WAL, sync FULL + fullfsync",7.9604,7.5939,262.0
+local,darwin,1.0,WAL FULL + checkpoint K=5,2.1513,1.7208,262.0
+local,darwin,1.0,WAL FULL + checkpoint K=1,2.1863,1.9712,262.0
+local,darwin,10.0,no fault tolerance (B0),12.7793,12.5758,0.1
+local,darwin,10.0,"WAL, no fsync",13.3863,13.1119,262.0
+local,darwin,10.0,"WAL, sync NORMAL",13.3225,13.1671,262.0
+local,darwin,10.0,"WAL, sync FULL",13.7033,13.5859,262.0
+local,darwin,10.0,"WAL, sync FULL + fullfsync",22.7455,22.1248,262.0
+local,darwin,10.0,WAL FULL + checkpoint K=5,13.7229,13.5869,262.0
+local,darwin,10.0,WAL FULL + checkpoint K=1,13.9436,13.8823,262.0
+cluster,darwin,0.0,no fault tolerance (B0),2.2983,2.0274,
+cluster,darwin,0.0,"WAL, sync FULL + checkpoint K=5",4.8248,4.5103,
