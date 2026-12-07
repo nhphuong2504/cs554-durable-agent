@@ -7,3 +7,12 @@ __pycache__/
 *.db-shm
 local-run/
 tmp*/
+
+# documents and media (shared separately, not part of the code repo)
+*.pdf
+*.docx
+*.doc
+*.pptx
+*.mp4
+*.mov
+.DS_Store
